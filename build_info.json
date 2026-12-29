@@ -1,0 +1,9 @@
+{
+  "app": "admin",
+  "commit": "f201a752a19804f1282949cbeb1c002416b96771",
+  "commit_message": "Test errands never look real: errands.is_test, hidden in founder/admin views",
+  "branch": "master",
+  "built_at": "2026-12-29T13:10:11.241514+00:00",
+  "uncommitted_changes": true,
+  "unpushed_commits": 0
+}
